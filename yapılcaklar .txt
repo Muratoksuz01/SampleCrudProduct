@@ -1,0 +1,32 @@
+bir compnetn yaz hem formda hem serach da kullanılsın 
+editte ve create file secilmeese kontorl calişiyor ama formMessage calişmıyor digerlirnde calişiyor 
+
+- update ve create sen sorna setProduct kalacak ve yereine hook olan feekproducts gelecek               tamam
+- sheette inputlarda hata mesajlarıın özellestir                                                        tamam
+- categori ismim gelecek                                                                                tamam
+- imageref current if kontorlu kaldır                                                                   tamam
+- img div seklinde kullan                                                                               tamam
+- sheet daha geniş olsun ve butonlar yan yana olsun                                                     tamam
+- barkod uzunluk kontrolu                                                                               tamam
+- toast daha belirgin olsun                                                                             tamam
+- card lar responsive w min max belirle h min max beli                                                  tamam        
+updteımage fok arastır multipart... kısmı nerelerde kullanılır                                          tamam
+- FC<> nedir bu ogren                                                                                   tamam
+- foksiyon ve degisken iismlerri kucuk harfle baslar                                                    tamam
+        interface class buyuk bunu yap                                                                  tamam
+- form dan gelen verilri fom.getValues olarak al                                                        tamam
+- silinen urunun ismi gelsin                                                                            tamam
+- turkcelestır                                                                                          tamam                                                          
+detail sayfası image h full w yarı olacak ve                                                            tamam 
+bilgiler on plana cıkacak                                                                               tamam
+- foksinlarda () olmassa ne olur bu nedir                                                               tamam
+- productPayload bunu tekrar set etmene geek yok                                                        
+- update sheette dedaultvalues useform olmalı 
+- formlarda kullanacagım icin productformshema yap  :sayfa A
+- controller kategori ve resim icin bunları custom form field icine al                                  tamam 
+- fieldState arastır
+
+
+
+
+
